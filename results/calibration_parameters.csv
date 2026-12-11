@@ -1,0 +1,5 @@
+model,a,b,formula,fit_year,n,events,isotonic_knots
+logistic,0.5932966685712809,1.1380585677726063,calibrated_probability = sigmoid(a + b * logit(raw_probability)),2014,47735,1805,70
+logistic_without_industry,0.7323311747332515,1.1784053881898056,calibrated_probability = sigmoid(a + b * logit(raw_probability)),2014,47735,1805,80
+boosting,0.33802252427153906,1.0410163729857111,calibrated_probability = sigmoid(a + b * logit(raw_probability)),2014,47735,1805,98
+boosting_without_industry,0.28723907507923785,1.0245429128223713,calibrated_probability = sigmoid(a + b * logit(raw_probability)),2014,47735,1805,97

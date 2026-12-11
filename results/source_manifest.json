@@ -1,0 +1,20 @@
+[
+  {
+    "file": "7a_2010_2019.csv",
+    "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2010_FY2019_asof_260930.csv",
+    "bytes": 255300948,
+    "sha256": "39aa32b71fb5dbb4bfb178c9b3d597c92bb6903622027c2f8360d13e57d0abb2"
+  },
+  {
+    "file": "7a_2020_present.csv",
+    "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2020_Present_asof_260930.csv",
+    "bytes": 188484797,
+    "sha256": "b56194df6da2c22c318fcfc9f8f087152bc54e2be391c4cc70316514c37ef8e6"
+  },
+  {
+    "file": "dictionary.xlsx",
+    "url": "https://data.sba.gov/sites/default/files/uploaded_resources/7a_504_foia_data_dictionary.xlsx",
+    "bytes": 24529,
+    "sha256": "777ba97a6f92e325f79905610816cb59d41f1971cd964c54dc30ef02730a3941"
+  }
+]

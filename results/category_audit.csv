@@ -1,0 +1,13 @@
+period,feature,fit_levels,missing,unseen,n
+2013,state,56,0,0,40192
+2013,business_type,3,2,0,40192
+2013,business_age,8,42,0,40192
+2013,processing,21,0,0,40192
+2013,interest_type,2,0,0,40192
+2013,industry,20,0,0,40192
+2020-21,state,56,0,0,72073
+2020-21,business_type,3,0,0,72073
+2020-21,business_age,8,132,19467,72073
+2020-21,processing,21,0,60,72073
+2020-21,interest_type,2,0,0,72073
+2020-21,industry,20,0,0,72073

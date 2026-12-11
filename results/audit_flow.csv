@@ -1,0 +1,14 @@
+step,removed,remaining
+Raw records,0,949395
+exact_duplicate_rows_removed,1532,947863
+not_7a,0,947863
+malformed_date,0,947863
+undisbursed_or_cancelled,140096,807767
+unsupported_status,0,807767
+missing_first_disbursement,266,807501
+missing_or_invalid_approval,468,807033
+invalid_amount,0,807033
+insufficient_follow_up,252103,554930
+invalid_event_date,4,554926
+known_chargeoff_missing_date,13,554913
+invalid_payment_date,6,554907
